@@ -1,0 +1,9 @@
+.build/
+dist/
+.DS_Store
+__pycache__/
+ThirdParty/ffmpeg/ffmpeg
+ThirdParty/ffmpeg/ffprobe
+*_已修复*.mp4
+/NDM获取M3U8链接教程.md
+/m3u8-darwin-arm64
